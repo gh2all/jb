@@ -68,15 +68,15 @@ hr {
     position: absolute;
     top: 100%;
     left: 50%;
-    width: 800px;
-    height: 800px;
+    width: 350px;
+    height: 350px;
     margin-top: 37px;
     margin-left: -190px;
     
     z-index: -1;
     pointer-events: none;
     background:
-        url("GoldHEN.svg") center
+url("GoldHEN.svg") center no-repeat,
         radial-gradient(circle closest-side,
             rgba(108, 23, 42, 1.000) 0%,
             rgba(108, 23, 42, 0.968) 0%,
@@ -93,6 +93,6 @@ hr {
 
 @media (orientation: portrait) {
     body {
-        background-size: 100% 100%, 100% 780px;
+        background-size: 100% 100%, 100% 1200px;
     }
 }
