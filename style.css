@@ -80,6 +80,6 @@ hr {
 
 @media (orientation: portrait) {
     body {
-        background-size: 120% 120%, 100% 780px;
+        background-size: 100% 100%, 100% 780px;
     }
 }
