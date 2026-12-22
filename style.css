@@ -18,20 +18,20 @@ body {
         linear-gradient(
             90deg,
             #080809 0%,
-            rgba(8, 8, 9, 0.85) 0%,
-            rgba(8, 8, 9, 0) 0%,
-            rgba(8, 8, 9, 0) 0%,
-            rgba(8, 8, 9, 0.85) 0%,
+            rgba(8, 8, 9, 0.85) 8%,
+            rgba(8, 8, 9, 0) 22%,
+            rgba(8, 8, 9, 0) 78%,
+            rgba(8, 8, 9, 0.85) 92%,
             #080809 100%
         ),
         linear-gradient(
             180deg,
             rgba(155, 20, 45, 0.48) 0%,
-            rgba(130, 16, 37, 0.34) 0%,
-            rgba(95, 12, 28, 0.20) 0%,
-            rgba(58, 8, 17, 0.09) 0%,
-            rgba(26, 4, 10, 0.03) 0%,
-            rgba(8, 8, 9, 0) 0%
+            rgba(130, 16, 37, 0.34) 3.4%,
+            rgba(95, 12, 28, 0.20) 6.8%,
+            rgba(58, 8, 17, 0.09) 10.1%,
+            rgba(26, 4, 10, 0.03) 12.8%,
+            rgba(8, 8, 9, 0) 15%
         );
     background-position: center top;
     background-repeat: no-repeat;
@@ -65,32 +65,33 @@ hr {
 
 #msgs::after {
     content: "";
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 380px;
+    height: 380px;
+    margin-top: 37px;
+    margin-left: -190px;
     z-index: -1;
     pointer-events: none;
     background:
-url("GoldHEN.svg") center no-repeat,
+        url("GoldHEN.svg") center no-repeat,
         radial-gradient(circle closest-side,
             rgba(108, 23, 42, 1.000) 0%,
-            rgba(108, 23, 42, 0.968) 0%,
-            rgba(108, 23, 42, 0.876) 0%,
-            rgba(108, 23, 42, 0.739) 0%,
-            rgba(108, 23, 42, 0.578) 0%,
-            rgba(108, 23, 42, 0.414) 0%,
-            rgba(108, 23, 42, 0.265) 0%,
-            rgba(108, 23, 42, 0.146) 0%,
-            rgba(108, 23, 42, 0.062) 0%,
-            rgba(108, 23, 42, 0.015) 0%,
-            rgba(108, 23, 42, 0.000) 0%);
-    background-size: cover;
+            rgba(108, 23, 42, 0.968) 10%,
+            rgba(108, 23, 42, 0.876) 20%,
+            rgba(108, 23, 42, 0.739) 30%,
+            rgba(108, 23, 42, 0.578) 40%,
+            rgba(108, 23, 42, 0.414) 50%,
+            rgba(108, 23, 42, 0.265) 60%,
+            rgba(108, 23, 42, 0.146) 70%,
+            rgba(108, 23, 42, 0.062) 80%,
+            rgba(108, 23, 42, 0.015) 90%,
+            rgba(108, 23, 42, 0.000) 100%);
 }
 
 @media (orientation: portrait) {
     body {
-        background-size: 100% 100%, 100% 300px;
+        background-size: 100% 100%, 100% 780px;
     }
 }
