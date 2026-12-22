@@ -86,7 +86,7 @@ url("GoldHEN.svg") center no-repeat,
             rgba(108, 23, 42, 0.062) 0%,
             rgba(108, 23, 42, 0.015) 0%,
             rgba(108, 23, 42, 0.000) 0%);
-    background-position: center center;
+    background-size: cover;
 }
 
 @media (orientation: portrait) {
