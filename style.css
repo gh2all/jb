@@ -76,6 +76,18 @@ hr {
     pointer-events: none;
     background:
         url("GoldHEN.svg") center no-repeat,
+        radial-gradient(circle closest-side,
+            rgba(8, 8, 9, 1.000) 0%,
+            rgba(8, 8, 9, 0.968) 10%,
+            rgba(8, 8, 9, 0.876) 20%,
+            rgba(8, 8, 9, 0.739) 30%,
+            rgba(8, 8, 9, 0.578) 40%,
+            rgba(8, 8, 9, 0.414) 50%,
+            rgba(8, 8, 9, 0.265) 60%,
+            rgba(8, 8, 9, 0.146) 70%,
+            rgba(8, 8, 9, 0.062) 80%,
+            rgba(8, 8, 9, 0.015) 90%,
+            rgba(8, 8, 9, 0.000) 100%);
 }
 
 @media (orientation: portrait) {
