@@ -65,7 +65,7 @@ hr {
 
 #msgs::after {
     content: "";
-    position: fixed;
+    position: absolute;
     top: 100%;
     left: 50%;
     width: 350px;
@@ -80,6 +80,6 @@ hr {
 
 @media (orientation: portrait) {
     body {
-        background-size: 100% 100%, 100% 780px;
+        background-size: 150% 150%, 150% 780px;
     }
 }
