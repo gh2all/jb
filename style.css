@@ -48,6 +48,9 @@ h1 {
     letter-spacing: 0;
     font-size: 25px;
     color: white;
+    padding: 0;
+    margin: -27;
+    box-sizing: border-box;
 }
 
 a {
