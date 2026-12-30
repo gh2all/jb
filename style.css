@@ -13,13 +13,40 @@ body {
     margin: 0;
     padding: 0;
     overflow: hidden;
-    background:-webkit-radial-gradient(50% 25%,circle,#123A63 0%,##00008B 55%,#041634 100%);
-    background:radial-gradient(circle at 50% 25%,#123A63 0%,#0b3675 55%,#041634 100%);
+    background-color: #080809;
+    background-image:
+        linear-gradient(
+            90deg,
+            #080809 0%,
+            rgba(0, 0, 139, 0.85) 100%,
+            rgba(0, 0, 139, 0) 22%,
+            rgba(0, 0, 139, 0) 78%,
+            rgba(0, 0, 139, 0.85) 92%,
+            #080809 100%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(0, 0, 139, 0.48) 100%,
+            rgba(0, 0, 139, 0.34) 3.4%,
+            rgba(0, 0, 139, 0.20) 6.8%,
+            rgba(0, 0, 139, 0.09) 10.1%,
+            rgba(0, 0, 139, 0.03) 12.8%,
+            rgba(0, 0, 139, 0) 15%
+        );
     background-position: center top;
     background-repeat: no-repeat;
     transform: translateZ(0);
     color: white;
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+#Header h1{
+font-size:36px;
+font-weight:900;
+letter-spacing:.1em;
+text-transform:uppercase;
+color:#008000;
+text-shadow:0 0 22px rgba(56,189,248,.35);
+line-height:1.15
 }
 
 footer,#foot{
@@ -77,7 +104,18 @@ hr {
     pointer-events: none;
     background:
         url("GoldHEN.svg") center no-repeat,
-    
+    radial-gradient(circle closest-side,
+            rgba(0, 0, 139, 1.000) 0%,
+            rgba(0, 0, 139, 0.968) 0%,
+            rgba(0, 0, 139, 0.876) 0%,
+            rgba(0, 0, 139, 0.739) 0%,
+            rgba(0, 0, 139, 0.578) 0%,
+            rgba(0, 0, 139, 0.414) 0%,
+            rgba(0, 0, 139, 0.265) 0%,
+            rgba(0, 0, 139, 0.146) 0%,
+            rgba(0, 0, 139, 0.062) 0%,
+            rgba(0, 0, 139, 0.015) 0%,
+            rgba(0, 0, 139, 0.000) 0%);
 }
 
 @media (orientation: portrait) {
