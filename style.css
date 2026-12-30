@@ -13,32 +13,30 @@ body {
     margin: 0;
     padding: 0;
     overflow: hidden;
-    background-color: #080809;
-    background-image:
-        linear-gradient(
-            90deg,
-            #080809 0%,
-            rgba(8, 8, 9, 0.85) 8%,
-            rgba(8, 8, 9, 0) 22%,
-            rgba(8, 8, 9, 0) 78%,
-            rgba(8, 8, 9, 0.85) 92%,
-            #080809 100%
-        ),
-        linear-gradient(
-            180deg,
-            rgba(0, 159, 255, 0.48) 0%,
-            rgba(0, 159, 255, 0.34) 3.4%,
-            rgba(0, 159, 255, 0.20) 6.8%,
-            rgba(0, 159, 255, 0.09) 10.1%,
-            rgba(0, 159, 255, 0.03) 12.8%,
-            rgba(8, 8, 9, 0) 15%
-        );
+    background:-webkit-radial-gradient(50% 25%,circle,#123A63 0%,##00008B 55%,#041634 100%);
+    background:radial-gradient(circle at 50% 25%,#123A63 0%,#0b3675 55%,#041634 100%);
     background-position: center top;
     background-repeat: no-repeat;
     transform: translateZ(0);
     color: white;
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
 }
+
+footer,#foot{
+    font-size:22px;
+    font-weight:900;
+    color:#008000;
+    text-shadow:0 0 22px rgba(56,189,248,.35);
+    letter-spacing:.5px;
+    background:#11151b;
+    display:inline-block;
+    padding:7px 16px;
+    border:1px solid #1e2732;
+    border-radius:20px;
+    -webkit-flex-shrink:0;
+    flex-shrink:0
+}
+
 
 h1 {
     position: relative;
@@ -79,18 +77,7 @@ hr {
     pointer-events: none;
     background:
         url("GoldHEN.svg") center no-repeat,
-        radial-gradient(circle closest-side,
-            rgba(8, 8, 9, 1.000) 0%,
-            rgba(8, 8, 9, 0.968) 10%,
-            rgba(8, 8, 9, 0.876) 20%,
-            rgba(8, 8, 9, 0.739) 30%,
-            rgba(8, 8, 9, 0.578) 40%,
-            rgba(8, 8, 9, 0.414) 50%,
-            rgba(8, 8, 9, 0.265) 60%,
-            rgba(8, 8, 9, 0.146) 70%,
-            rgba(8, 8, 9, 0.062) 80%,
-            rgba(8, 8, 9, 0.015) 90%,
-            rgba(8, 8, 9, 0.000) 100%);
+    
 }
 
 @media (orientation: portrait) {
