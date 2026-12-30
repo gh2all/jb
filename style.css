@@ -26,11 +26,11 @@ body {
         ),
         linear-gradient(
             180deg,
-            rgba(0, 159, 255, 0.48) 0%,
-            rgba(0, 159, 255, 0.34) 3.4%,
-            rgba(0, 159, 255, 0.20) 6.8%,
-            rgba(0, 159, 255, 0.09) 10.1%,
-            rgba(0, 159, 255, 0.03) 12.8%,
+            rgba(0, 0, 139, 0.48) 0%,
+            rgba(0, 0, 139, 0.34) 3.4%,
+            rgba(0, 0, 139, 0.20) 6.8%,
+            rgba(0, 0, 139, 0.09) 10.1%,
+            rgba(0, 0, 139, 0.03) 12.8%,
             rgba(0, 0, 139, 0) 15%
         );
     background-position: center top;
@@ -47,7 +47,8 @@ h1 {
     font-weight: normal;
     letter-spacing: 0;
     font-size: 25px;
-    color: white;
+    color: green;
+    font-weight:900;
     padding: 0;
     margin: -27;
     box-sizing: border-box;
