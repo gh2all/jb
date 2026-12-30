@@ -27,41 +27,17 @@ body {
         linear-gradient(
             180deg,
             rgba(0, 0, 139, 0.48) 100%,
-            rgba(0, 0, 139, 0.34) 3.4%,
-            rgba(0, 0, 139, 0.20) 6.8%,
-            rgba(0, 0, 139, 0.09) 10.1%,
-            rgba(0, 0, 139, 0.03) 12.8%,
-            rgba(0, 0, 139, 0) 15%
+            rgba(0, 0, 139, 0.34) 100%,
+            rgba(0, 0, 139, 0.20) 100%,
+            rgba(0, 0, 139, 0.09) 100%,
+            rgba(0, 0, 139, 0.03) 100%,
+            rgba(0, 0, 139, 0) 100%
         );
     background-position: center top;
     background-repeat: no-repeat;
     transform: translateZ(0);
     color: white;
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
-}
-#Header h1{
-font-size:36px;
-font-weight:900;
-letter-spacing:.1em;
-text-transform:uppercase;
-color:#008000;
-text-shadow:0 0 22px rgba(56,189,248,.35);
-line-height:1.15
-}
-
-footer,#foot{
-    font-size:22px;
-    font-weight:900;
-    color:#008000;
-    text-shadow:0 0 22px rgba(56,189,248,.35);
-    letter-spacing:.5px;
-    background:#11151b;
-    display:inline-block;
-    padding:7px 16px;
-    border:1px solid #1e2732;
-    border-radius:20px;
-    -webkit-flex-shrink:0;
-    flex-shrink:0
 }
 
 
